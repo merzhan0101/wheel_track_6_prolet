@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/login.css?v={{ static_version }}">
+    <link rel="shortcut icon" href="/static/sit_logo_1.svg" type="image/x-icon">
+    <title>Авторизация</title>
+</head>
+<body>
+
+    <!-- ВИДОС ПМК -->
+    <div class="movie-wrap">
+		<video class="movie-movie" muted="" autoplay="autoplay" loop="" playsinline="">
+			<source src="/static/newmovie.mp4" type="video/mp4">
+		</video>
+	</div>
+
+    <!-- ФОРМА АВТОРИЗАЦИИ -->
+    <form action="/login" method="post" id="form_login">
+        <img id="logo" src="/static/sit_logo_1.svg" alt="">
+
+        <div class="input-group">
+            <span class="icon">👤</span>
+            <input type="text" placeholder="Логин" id="username" name="username" required>
+        </div>
+
+        <div class="input-group">
+            <span class="icon">🔒</span>
+            <input type="password" placeholder="Пароль" id="password" name="password" required>
+        </div>
+
+        <label id="show_pass">
+            <input type="checkbox" id="show_password"> Показать пароль
+        </label>
+
+        <button id="login_in">Войти</button><br>
+        <p id="auth"></p>
+    </form>
+    
+<script src="/js/login.js?v={{ static_version }}"></script>
+</body>
+</html>

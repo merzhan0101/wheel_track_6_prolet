@@ -1,0 +1,187 @@
+@import url("../fonts/stylesheet.css");
+
+html, body {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 400;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+/* Фон-видео */
+.movie-wrap {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    overflow: hidden;
+}
+
+.movie-wrap video {
+    min-width: 100%;
+    min-height: 100%;
+    object-fit: cover;
+}
+
+/* Лого */
+#logo {
+    width: 85%;
+    margin-bottom: -25px;
+    margin-top: -20px;
+    animation: fadeIn 1.2s ease;
+}
+
+/* Форма */
+#form_login {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 30px 40px;
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+    width: 350px;
+    text-align: center;
+    animation: fadeInUp 1s ease;
+}
+
+/* Поля ввода */
+input[type=text], input[type=password] {
+    width: 100%;
+    padding: 12px;
+    margin: 12px 0;
+    border: none;
+    border-radius: 8px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    font-size: 14px;
+    text-transform: uppercase;
+    background: rgba(255, 255, 255, 0.8);
+    transition: all 0.3s ease;
+}
+
+input[type=text]:focus, input[type=password]:focus {
+    outline: none;
+    background: #fff;
+    box-shadow: 0 0 10px rgba(0, 123, 255, 0.4);
+}
+
+.input-group {
+    position: relative;
+    width: 100%;
+    margin: 12px 0;
+}
+
+.input-group .icon {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 16px;
+    opacity: 0.7;
+}
+
+.input-group input {
+    width: 80%;
+    padding: 12px 12px 12px 38px; /* отступ слева под иконку */
+    border: none;
+    border-radius: 8px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    font-size: 14px;
+    text-transform: uppercase;
+    background: rgba(255, 255, 255, 0.8);
+    transition: all 0.3s ease;
+}
+
+.input-group input:focus {
+    outline: none;
+    background: #fff;
+    box-shadow: 0 0 10px rgba(0, 123, 255, 0.4);
+}
+
+
+/* Кнопка */
+button {
+    /* width: 100%; */
+    background: linear-gradient(135deg, #0275d8, #00bfff);
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    padding: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-top: 15px;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #ff9301, #ffb347);
+    transform: translateY(-2px);
+}
+
+button:focus {
+    outline: none;
+    box-shadow: 0 0 10px rgba(0, 123, 255, 0.4);
+}
+
+/* Ошибка */
+#auth {
+    color: red;
+    font-size: 25px;
+    margin-top: 10px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+}
+
+/* Чекбокс */
+#show_pass {
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 8px;
+    color: #fff;
+    /* color: #222; */
+}
+
+#show_password {
+    transform: scale(1.2);
+    cursor: pointer;
+    margin-left: 12px;
+}
+
+/* Анимации */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Адаптивность */
+@media (max-width: 500px) {
+    #form_login {
+        width: 90%;
+        padding: 20px;
+    }
+    #logo {
+        width: 70%;
+    }
+}

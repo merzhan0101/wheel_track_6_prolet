@@ -1,0 +1,25 @@
+# Rust build
+/target/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE configs
+.vscode/
+.idea/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Node modules
+node_modules/
+
+# Environment files
+.env
+.env.*
+
+# Docs (keep Word and PDF files out of the repo)
+src/*.docx
+src/*.pdf
